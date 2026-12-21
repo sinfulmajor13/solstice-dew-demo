@@ -1,0 +1,15 @@
+{
+  "name": "Solstice Dew — Baby Sleep, Mood & Food Diary",
+  "short_name": "Solstice Dew",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0D0F16",
+  "theme_color": "#0D0F16",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
